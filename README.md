@@ -10,12 +10,12 @@ Scikit-learn
 Matplotlib / Seaborn
 
 **Machine Learning Algorithms Used**
-Logistic Regression
+LogisticRegression
 KNN
-Naive Bayes
+NaiveBayes
 
 **Purpose**
 The goal of this project is to:
-Understand how ML is used in finance
-Learn classification problems
+Understand how ML is used in finance and 
+Learn classification problems to
 Build a real-world loan approval model
